@@ -78,9 +78,6 @@ This Integration has some Development Options to be used in conjunction with the
 
 ```yaml
 homeconnect_ws:
-  # Allow creating new config entries from a Diagnostic dump
-  setup_from_dump_enabled: True
-
   # Override the host in the config flow.
   override_host: "192.168.0.10"
 
